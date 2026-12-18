@@ -1,7 +1,4 @@
 "region","day","stage","category","span_start","status","told_at"
-"South Sweden","2026-12-17","confirmed","Good","2026-12-17T10:00:00Z","live","2026-12-16T02:16:00Z"
-"Varberg","2026-12-17","heads_up","Good","2026-12-17T14:00:00Z","live","2026-12-09T03:45:15Z"
-"West Jutland","2026-12-17","heads_up","Marginal","2026-12-17T07:00:00Z","live","2026-12-10T22:32:47Z"
 "Åsa","2026-12-18","heads_up","Good","2026-12-18T08:00:00Z","live","2026-12-13T21:25:35Z"
 "East Skåne","2026-12-18","heads_up","Good","2026-12-18T08:00:00Z","live","2026-12-10T22:32:47Z"
 "South Sweden","2026-12-18","heads_up","Good","2026-12-18T07:00:00Z","live","2026-12-09T20:48:50Z"
@@ -19,3 +16,4 @@
 "East Skåne","2026-12-25","heads_up","Good","2026-12-25T07:00:00Z","live","2026-12-16T17:09:06Z"
 "West Jutland","2026-12-25","heads_up","Epic","2026-12-25T07:00:00Z","live","2026-12-16T02:16:00Z"
 "West Jutland","2026-12-26","heads_up","Good","2026-12-26T14:00:00Z","live","2026-12-17T12:56:32Z"
+"West Jutland","2026-12-27","heads_up","Good","2026-12-27T07:00:00Z","live","2026-12-18T12:38:02Z"
